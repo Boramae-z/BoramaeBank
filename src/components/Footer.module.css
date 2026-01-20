@@ -1,0 +1,49 @@
+.footer {
+    background-color: var(--secondary);
+    color: var(--text-light);
+    padding: 4rem 0 2rem;
+    margin-top: 4rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    margin-bottom: 3rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.heading {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.text {
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+.divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 2rem 0;
+}
+
+.legal {
+    font-size: 0.875rem;
+    color: #64748b;
+    text-align: center;
+}
+
+.copyright {
+    margin-top: 1rem;
+    color: #475569;
+}
